@@ -2,10 +2,10 @@
 
 ## Index
 
--   ``source``: Contains main *.rst files
--   ``tutorials``: python script describe how to use the api
--   ``examples``: Fury app showcases
--   ``build``: Contains the generated documentation
+-   ``source``: Contains the main .rst (reStructuredText) files used to write the documentation.
+-   ``tutorials``: Includes Python scripts that demonstrate how to use the API step by step.
+-   ``examples``: Showcases example use cases and applications of the Fury app.
+-   ``build``: Stores the final generated documentation after the build process.
 
 ## Doc generation steps:
 
